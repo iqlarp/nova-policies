@@ -1,16 +1,13 @@
 # Nova Bot Terms of Service
 
-Nova provides moderation tools, welcome messages, and support tickets
-for Discord servers.
+Updated 5 December 2026.
 
-By using Nova, you agree to follow Discord’s Terms of Service,
-Discord’s Community Guidelines, and the rules of the server you’re in.
+Nova provides moderation, support tickets, welcome and boost messages, leveling, partnerships, giveaways and music tools for Discord servers. Members with the necessary permissions can manage supported settings from Discord or the [Nova dashboard](https://auth.novabots.bond/dashboard).
 
-Use commands only for their intended purpose. Do not use Nova to
-harass members, send spam, or access another member’s private ticket
-without permission.
+By using Nova, you agree to follow Discord’s Terms of Service, Discord’s Community Guidelines, and the rules of the server you’re in. [Discord Terms of Service](https://discord.com/terms) · [Discord Community Guidelines](https://discord.com/guidelines).
 
-Server administrators choose which features to enable and who can
-use them. They can remove Nova from their server at any time.
+Use commands only for their intended purpose. Do not use Nova to harass members, send spam, or access another member’s private ticket without permission.
 
-For support or to report misuse, contact [https://discord.gg/xX8MmCqJs6].
+Server administrators configure features, roles and channels. Some actions also require specific Discord permissions or are reserved for the bot owner. Administrators can remove Nova from their server at any time.
+
+For support or to report misuse, contact the [Nova support server](https://discord.gg/xX8MmCqJs6). For questions about your information, see [Privacy and data requests](https://iqlarp.github.io/nova-policies/privacy.html).

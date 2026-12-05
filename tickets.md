@@ -1,22 +1,21 @@
-## Support tickets
+# Support tickets and transcripts
 
-When a ticket closes, Nova reads the available messages in the ticket
-channel and creates a text transcript. Nova posts the transcript in the
-Discord channel the server administrator selected for ticket archives.
-People who can view that channel can read the transcript.
+Updated 5 December 2026.
 
-The archive post identifies who opened and closed the ticket, its
-category, and the assigned staff member, if any. Nova also saves the
-ticket’s closure time and the Discord user ID of the person who closed it.
-Deleting the original ticket channel leaves the archived transcript in place.
+When you open a ticket, Nova creates a Discord channel for you and the support team. If the server uses an intake form, your submitted answers are posted in that ticket and can appear in its transcript.
 
-To request deletion of ticket data, visit [the Nova.gg support server](https://discord.gg/xX8MmCqJs6)
-and ask in #support how to submit a private request. Keep ticket contents
-and other personal details out of the public channel.
+## What the transcript contains
 
-Each ticket transcript includes the server and channel names and IDs,
-and the time the transcript was created. For each message Nova can
-retrieve, it records the timestamp, the author’s Discord tag and user ID,
-the message text available to Nova, and any attachment links. For messages
-with embeds, such as link previews, it also records how many embeds
-the message contains.
+On closure, Nova reads the messages it can retrieve, orders them by time and creates a text transcript. It records the server and channel names and IDs, the time of export, and each available message’s timestamp, author tag and Discord ID, text and attachment links. For embeds, Nova includes their titles and descriptions, which can contain intake answers or link-preview text.
+
+## Where the transcript goes
+
+| Archive configuration | What happens when a ticket closes |
+| --- | --- |
+| A restricted text channel passes Nova’s archive-permission check | Nova posts the transcript there. People with access to that channel can read it. |
+| The selected text channel is visible more widely | Nova uses a separately configured restricted archive if one passes the check. Otherwise it saves the transcript privately on the bot host. The wider channel can receive a closure notice without the conversation attached. |
+| The configured destination is missing, invalid or the ticket channel itself | Nova leaves the ticket open and reports the configuration problem. |
+
+The private Discord archive post identifies the opener, closer, category, review decision and assigned staff, when applicable. After archiving, Nova deletes the original ticket channel and records the closure time and closer’s Discord ID. The archive survives deletion of the original channel.
+
+For a private request about your ticket data, use [Privacy and data requests](https://iqlarp.github.io/nova-policies/privacy.html#retention-and-deletion-requests).

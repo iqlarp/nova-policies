@@ -1,34 +1,21 @@
-## AI replies
+# Owner chat and AI replies
 
-When Nova requests an AI reply, it sends the request input and Nova’s
-reply instructions to OpenAI. It also sends a safety identifier created
-by hashing the requesting user’s Discord ID. This identifier is consistent
-across requests from the same Discord account. Nova sets `store: false`
-on the reply request.
-## AI chat and conversation history
+Updated 5 December 2026.
 
-Only the bot owner can use Nova’s AI chat. Nova takes the text the owner
-enters after a chat command or, in a server, after a mention of Nova at
-the start of a message.
+## Temporary chat history
 
-Nova generates a simulated reply locally and adds the owner’s input and
-Nova’s reply to its conversation history. Direct messages have a separate
-history from server conversations. In servers, Nova keeps a separate
-history for each channel.
+Only the bot owner can use this chat. A chat command works in a direct message or server channel. In a server, the owner can also start a message by mentioning Nova. The current cloud build generates a simulated reply on the bot host. This command does not send the conversation to OpenAI.
 
-This chat feature does not send prompts, conversation history, or replies
-to OpenAI. It does not add other members’ messages to the chat history.
+Nova keeps one history for direct messages and a separate history for each server channel where the owner chats. Each history holds up to 20 entries. A prompt and its reply count as two entries. Each contains the text, role and time. Only the owner’s prompts and Nova’s replies enter these histories.
 
-Nova keeps temporary chat history in the running bot’s memory. For each
-conversation, it keeps up to 20 entries. The owner’s prompt and Nova’s
-reply each count as one entry. Each entry includes the text, who sent it
-(owner or bot), and a timestamp. When a conversation exceeds 20 entries,
-Nova drops its oldest entry.
+When a history fills, Nova drops the oldest entry. When a new conversation would exceed 50 histories, it drops the earliest-created history. The owner can clear the direct-message history. Restarting Nova clears all in-memory histories. Messages already posted in Discord remain subject to Discord’s message and channel controls.
 
-Nova keeps up to 50 conversation histories. When it adds a 51st, it
-removes the earliest-created history. The bot owner can clear a history,
-and restarting the bot clears all of these temporary histories.Nova keeps temporary chat history in the running bot’s memory. For each
-conversation, it keeps up to 20 entries. The owner’s prompt and Nova’s
-reply each count as one entry. Each entry includes the text, who sent it
-(owner or bot), and a timestamp. When a conversation exceeds 20 entries,
-Nova drops its oldest entry.
+## Facts the owner chooses to save
+
+In direct messages, the owner can explicitly save, update or forget a project fact. Nova stores up to 200 entries on the bot host, with a key, value and update time. These entries survive a restart and can be removed by the owner separately from clearing chat history.
+
+## Separate OpenAI integration
+
+The cloud source includes an OpenAI integration that the current chat command does not call. If used, it sends the owner’s input to OpenAI for moderation. For an allowed request, it sends the input, Nova’s reply instructions and a stable safety identifier derived by hashing the owner’s Discord ID to generate a reply. It also checks the generated reply with OpenAI moderation. The reply request sets `store: false`.
+
+[OpenAI API data controls](https://platform.openai.com/docs/guides/your-data) · [Nova privacy and data requests](https://iqlarp.github.io/nova-policies/privacy.html)
