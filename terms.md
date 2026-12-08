@@ -10,4 +10,4 @@ Use commands only for their intended purpose. Do not use Nova to harass members,
 
 Server administrators configure features, roles and channels. Some actions also require specific Discord permissions or are reserved for the bot owner. Administrators can remove Nova from their server at any time.
 
-For support or to report misuse, contact the [Nova support server](https://discord.gg/xX8MmCqJs6). For questions about your information, see [Privacy and data requests](https://iqlarp.github.io/nova-policies/privacy.html).
+For support or to report misuse, contact the [Nova support server](https://discord.gg/3NkDeT7YA). For questions about your information, see [Privacy and data requests](https://iqlarp.github.io/nova-policies/privacy.html).
