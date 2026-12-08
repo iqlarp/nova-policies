@@ -7,6 +7,6 @@ Nova is a Discord bot developed by Mash. Use these pages to find out what happen
 - [Support tickets and transcripts](https://iqlarp.github.io/nova-policies/tickets.html)
 - [Owner chat and AI replies](https://iqlarp.github.io/nova-policies/ai-replies.html)
 
-To report misuse or request a correction or deletion, ask the support team how to submit your request privately. [Nova support server](https://discord.gg/xX8MmCqJs6).
+To report misuse or request a correction or deletion, ask the support team how to submit your request privately. [Nova support server](https://discord.gg/3NkDeT7YA).
 
 [Nova website](https://novabots.bond) · [Server dashboard](https://auth.novabots.bond/dashboard)
