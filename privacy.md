@@ -30,4 +30,4 @@ Nova has no scheduled expiry for ticket transcripts or moderation warnings in th
 
 To ask for a copy, correction or deletion of a record involving you, contact Nova support and ask how to submit the details privately. Identify the affected server and feature if you can. Keep ticket text and other personal details out of public channels. For a ticket transcript, ask staff to check both the Discord archive and the bot-host archive.
 
-[Nova support server](https://discord.gg/xX8MmCqJs6)
+[Nova support server](https://discord.gg/3NkDeT7YA)
