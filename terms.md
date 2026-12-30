@@ -1,8 +1,8 @@
 # Nova Bot Terms of Service
 
-Updated 5 December 2026.
+Updated 30 December 2026.
 
-Nova provides moderation, support tickets, welcome and boost messages, leveling, partnerships, giveaways and music tools for Discord servers. Members with the necessary permissions can manage supported settings from Discord or the [Nova dashboard](https://auth.novabots.bond/dashboard).
+Nova provides moderation, support tickets, welcome and boost messages, leveling, partnerships, giveaways, ban appeals and representation rewards for Discord servers. Members with the necessary permissions can manage supported settings from Discord or the [Nova dashboard](https://auth.novabots.bond/dashboard).
 
 By using Nova, you agree to follow Discord’s Terms of Service, Discord’s Community Guidelines, and the rules of the server you’re in. [Discord Terms of Service](https://discord.com/terms) · [Discord Community Guidelines](https://discord.com/guidelines).
 
